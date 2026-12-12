@@ -1,0 +1,12 @@
+{
+ "arch": "MobileNetV2",
+ "scenario": "A",
+ "classes": [
+  "Anthracnose",
+  "Gall Midge",
+  "Healthy",
+  "Powdery Mildew",
+  "Sooty Mould"
+ ],
+ "last_conv": "out_relu"
+}
