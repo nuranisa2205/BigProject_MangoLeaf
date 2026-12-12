@@ -38,7 +38,7 @@ with st.sidebar:
             "Hasil adalah diagnosis awal, bukan pengganti ahli pertanian.")
 
 source = st.radio("Sumber gambar", ["Kamera", "Unggah foto"], horizontal=True)
-if source.startswith("📷"):
+if source.startswith("kamera"):
     file = st.camera_input("Arahkan kamera ke satu daun mangga lalu ambil foto")
     st.caption("Di HP, kamera di tab ini sering memakai kamera depan. Untuk kamera belakang, "
                "pilih \"Unggah foto\" lalu \"Ambil foto\".")
