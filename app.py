@@ -39,4 +39,4 @@ with st.sidebar:
 
 source = st.radio("Sumber gambar", ["Kamera", "Unggah foto"], horizontal=True)
 if source == "Kamera":
-    file = st.camera_input("Arahkan
+    file = st.camera_input("Arahkan kamera ke satu daun mangga lalu ambil foto")
